@@ -44,6 +44,10 @@ A VLC Lua extension for marking video chapter points live, while you're watching
 - The dialog can't be reliably resized from Lua; its size is forced wider/taller via an invisible monospace spacer rather than a documented API.
 - The unsaved-changes warning on full VLC quit (not just closing the dialog) is best-effort — VLC may not always give the extension a chance to intervene before exiting.
 
+## Development
+
+Originally written five years ago; picked back up and extended (second chapter format, in-place editing) in 2026 with AI assistance.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
