@@ -46,4 +46,4 @@ A VLC Lua extension for marking video chapter points live, while you're watching
 
 ## License
 
-Add a license of your choice here before publishing.
+MIT — see [LICENSE](LICENSE).
