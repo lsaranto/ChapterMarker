@@ -2,6 +2,9 @@
 
 A VLC Lua extension for marking video chapter points live, while you're watching — no separate tool, no tabbing out of VLC.
 
+![Main window](Main-window.png)
+![Edit window](Edit-window.png)
+
 ## Features
 
 - **Add chapters on the fly**: click "Add chapter" during playback to mark the current position; each defaults to a time-based name you can rename later.
