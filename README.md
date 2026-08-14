@@ -15,7 +15,7 @@ A VLC Lua extension for marking video chapter points live, while you're watching
 
 ## Install
 
-1. Copy `ChapterMarker.lua` to VLC's Lua extensions folder:
+1. Copy [ChapterMarker.lua](ChapterMarker.lua) to VLC's Lua extensions folder:
    - Windows: `%APPDATA%\vlc\lua\extensions\` (or the shared install path, e.g. `C:\Program Files\VideoLAN\VLC\lua\extensions\`)
    - Mac: `/Applications/VLC.app/Contents/MacOS/share/lua/extensions/` or `~/Library/Application Support/org.videolan.vlc/lua/extensions/`
    - Linux: `~/.local/share/vlc/lua/extensions/`
@@ -47,6 +47,10 @@ A VLC Lua extension for marking video chapter points live, while you're watching
 ## Development
 
 Originally written five years ago; picked back up and extended (second chapter format, in-place editing) in 2026 with AI assistance.
+
+## Compatibility
+
+Tested with VLC 3.0.23.
 
 ## License
 
